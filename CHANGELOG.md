@@ -5,6 +5,7 @@
 ### Changed
 - The extension now lives at [autobrr/qui-extension](https://github.com/autobrr/qui-extension).
 - CI checks the release notes and reports Firefox package warnings on pull requests.
+- The GitHub repository has a Sponsor button with links to GitHub Sponsors, Buy Me a Coffee, and Ko-fi.
 
 ## 0.7.0 - 2026-12-12
 
